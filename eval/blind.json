@@ -1,0 +1,354 @@
+[
+ {
+  "id": 1,
+  "view": "builder",
+  "text": "hi i need a website for my bakery, can u do it?",
+  "labels": {
+   "deliverable": "confirmed"
+  }
+ },
+ {
+  "id": 2,
+  "view": "builder",
+  "text": "Bhai ek app banana hai tuition classes ke liye. Students attendance aur fees dekh sake. Budget thoda kam hai, dekh lena.",
+  "labels": {
+   "deliverable": "confirmed",
+   "features": "confirmed",
+   "audience": "confirmed",
+   "budget": "unclear"
+  }
+ },
+ {
+  "id": 3,
+  "view": "builder",
+  "text": "Need a landing page for our new protein bar launch. Goal is to collect pre-orders. Must be live by 15th Jan. We'll send product photos and copy by Monday.",
+  "labels": {
+   "deliverable": "confirmed",
+   "goal": "confirmed",
+   "deadline": "confirmed",
+   "content": "confirmed",
+   "responsibilities": "confirmed"
+  }
+ },
+ {
+  "id": 4,
+  "view": "builder",
+  "text": "make something modern and premium types for my interior design work, you know like those big brand sites",
+  "labels": {
+   "deliverable": "unclear",
+   "style": "unclear"
+  }
+ },
+ {
+  "id": 5,
+  "view": "builder",
+  "text": "We are a CA firm in Pune. Require 5 page website - Home, About, Services, Team, Contact. Content will be given by us. Budget 25k all inclusive. 50% advance, rest after it goes live.",
+  "labels": {
+   "deliverable": "confirmed",
+   "pages": "confirmed",
+   "content": "confirmed",
+   "budget": "confirmed",
+   "payment": "confirmed",
+   "responsibilities": "confirmed"
+  }
+ },
+ {
+  "id": 6,
+  "view": "builder",
+  "text": "mujhe online store chahiye saree bechne ke liye, COD aur UPI dono hona chahiye. jaldi chahiye yaar",
+  "labels": {
+   "deliverable": "confirmed",
+   "goal": "confirmed",
+   "features": "confirmed",
+   "deadline": "unclear"
+  }
+ },
+ {
+  "id": 7,
+  "view": "builder",
+  "text": "Hello, we want to revamp our old school website. Parents find it very hard to see notices and admission form on phone. It should work properly on mobile. Timeline we can discuss. Principal sir will give final approval.",
+  "labels": {
+   "deliverable": "confirmed",
+   "goal": "confirmed",
+   "audience": "confirmed",
+   "technical": "confirmed",
+   "done": "confirmed",
+   "deadline": "unclear",
+   "features": "unclear"
+  }
+ },
+ {
+  "id": 8,
+  "view": "builder",
+  "text": "can u make an app like swiggy but for my area only? how much will it cost",
+  "labels": {
+   "deliverable": "unclear",
+   "features": "unclear",
+   "audience": "unclear"
+  }
+ },
+ {
+  "id": 9,
+  "view": "builder",
+  "text": "Portfolio site for a wedding photographer. Dark theme, minimal, lots of white text on black. Gallery + enquiry form. 2 rounds of changes included na?",
+  "labels": {
+   "deliverable": "confirmed",
+   "style": "confirmed",
+   "features": "confirmed",
+   "revisions": "unclear"
+  }
+ },
+ {
+  "id": 10,
+  "view": "builder",
+  "text": "need wordpress site on our existing hostinger hosting, domain already bought. I should be able to add blogs myself.",
+  "labels": {
+   "deliverable": "confirmed",
+   "technical": "confirmed",
+   "features": "confirmed"
+  }
+ },
+ {
+  "id": 11,
+  "view": "builder",
+  "text": "website chahiye gym ka. pages wagera aap decide kar lo, photos main bhej dunga. 10-12k tak ho jayega?",
+  "labels": {
+   "deliverable": "confirmed",
+   "content": "confirmed",
+   "responsibilities": "confirmed",
+   "pages": "unclear",
+   "budget": "unclear"
+  }
+ },
+ {
+  "id": 12,
+  "view": "builder",
+  "text": "We need a booking system for our salon. Customers pick service, stylist and time slot and get WhatsApp confirmation. Admin panel for us to block dates. Will consider it done when a test booking goes end to end without any issue on both android and iphone.",
+  "labels": {
+   "deliverable": "confirmed",
+   "features": "confirmed",
+   "done": "confirmed",
+   "technical": "unclear",
+   "audience": "unclear"
+  }
+ },
+ {
+  "id": 13,
+  "view": "builder",
+  "text": "Just a simple one pager with our menu and location, nothing fancy. before diwali if possible",
+  "labels": {
+   "deliverable": "confirmed",
+   "pages": "confirmed",
+   "features": "confirmed",
+   "style": "confirmed",
+   "deadline": "unclear"
+  }
+ },
+ {
+  "id": 14,
+  "view": "builder",
+  "text": "Looking for a developer to build MVP of our edtech platform for class 9-12 students. Video lessons, quizzes, progress tracking. React preferred. Budget is flexible for the right person, payment milestone wise. Need first demo in 6 weeks.",
+  "labels": {
+   "deliverable": "confirmed",
+   "audience": "confirmed",
+   "features": "confirmed",
+   "technical": "confirmed",
+   "payment": "confirmed",
+   "deadline": "confirmed",
+   "budget": "unclear"
+  }
+ },
+ {
+  "id": 15,
+  "view": "builder",
+  "text": "site thik se banana, last wale developer ne bahut problem di thi. jab tak mujhe pasand na aaye tab tak changes karne padenge",
+  "labels": {
+   "deliverable": "unclear",
+   "done": "unclear",
+   "revisions": "unclear"
+  }
+ },
+ {
+  "id": 16,
+  "view": "builder",
+  "text": "Our NGO wants to get more donations online. Can you help? Some kind of page where people can give money and get 80G receipt",
+  "labels": {
+   "goal": "confirmed",
+   "features": "confirmed",
+   "deliverable": "unclear"
+  }
+ },
+ {
+  "id": 17,
+  "view": "builder",
+  "text": "pls share quote for ecommerce website, around 200 products, we will upload ourselves after you show how. razorpay integration. 30% advance.",
+  "labels": {
+   "deliverable": "confirmed",
+   "content": "confirmed",
+   "features": "confirmed",
+   "technical": "confirmed",
+   "payment": "confirmed",
+   "responsibilities": "confirmed"
+  }
+ },
+ {
+  "id": 18,
+  "view": "builder",
+  "text": "urgent!! need it by friday",
+  "labels": {
+   "deadline": "unclear"
+  }
+ },
+ {
+  "id": 19,
+  "view": "builder",
+  "text": "Real estate project ke liye website - floor plans, location map, brochure download aur lead form. Leads seedha hamare sales team ke email pe aane chahiye. Target NRI buyers hai. Content hamari agency degi, design aapka. Sign off Mr. Mehta karenge.",
+  "labels": {
+   "deliverable": "confirmed",
+   "features": "confirmed",
+   "audience": "confirmed",
+   "content": "confirmed",
+   "responsibilities": "confirmed",
+   "done": "confirmed",
+   "goal": "confirmed"
+  }
+ },
+ {
+  "id": 20,
+  "view": "builder",
+  "text": "Hey, following up on our call. Basically we want a dashboard for our delivery guys and office staff, maybe login for customers also later. Not sure about design, show us a few options. We can pay in 2-3 parts. Let me know what you need from our side.",
+  "labels": {
+   "deliverable": "confirmed",
+   "audience": "confirmed",
+   "features": "unclear",
+   "style": "unclear",
+   "payment": "unclear",
+   "responsibilities": "unclear"
+  }
+ },
+ {
+  "id": 21,
+  "view": "creator",
+  "text": "Need 3 reels for my cafe in Indiranagar. Budget 8k.",
+  "labels": {
+   "deliverable": "confirmed",
+   "product": "confirmed",
+   "budget": "confirmed"
+  }
+ },
+ {
+  "id": 22,
+  "view": "creator",
+  "text": "hey can u shoot some pics of our jewellery? want it to look classy",
+  "labels": {
+   "deliverable": "confirmed",
+   "product": "confirmed",
+   "style": "unclear"
+  }
+ },
+ {
+  "id": 23,
+  "view": "creator",
+  "text": "We're launching a vitamin C serum for working women 25-35. Need 2 UGC videos where you talk about how it fixed your dull skin. We will courier the product. Videos needed by 10th. We want to run them as ads on Meta for 3 months.",
+  "labels": {
+   "deliverable": "confirmed",
+   "product": "confirmed",
+   "audience": "confirmed",
+   "message": "confirmed",
+   "content": "confirmed",
+   "deadline": "confirmed",
+   "usage": "confirmed",
+   "responsibilities": "confirmed",
+   "goal": "confirmed"
+  }
+ },
+ {
+  "id": 24,
+  "view": "creator",
+  "text": "ek reel banani hai hamare naye kurta collection pe, festive vibe honi chahiye. followers badhane hai",
+  "labels": {
+   "deliverable": "confirmed",
+   "product": "confirmed",
+   "style": "confirmed",
+   "goal": "confirmed"
+  }
+ },
+ {
+  "id": 25,
+  "view": "creator",
+  "text": "Collab karoge? barter hai, hamara hair oil free milega aur aapko ek story + ek reel daalni hogi",
+  "labels": {
+   "deliverable": "confirmed",
+   "product": "confirmed",
+   "budget": "confirmed",
+   "payment": "confirmed",
+   "responsibilities": "unclear"
+  }
+ },
+ {
+  "id": 26,
+  "view": "creator",
+  "text": "Product photos for Amazon listing - 12 SKUs of steel bottles, white background, 4 angles each. Final files in JPG 2000px. One round of reshoot if something is off. Payment after delivery within 7 days.",
+  "labels": {
+   "deliverable": "confirmed",
+   "product": "confirmed",
+   "style": "confirmed",
+   "revisions": "confirmed",
+   "payment": "confirmed",
+   "done": "confirmed",
+   "goal": "confirmed"
+  }
+ },
+ {
+  "id": 27,
+  "view": "creator",
+  "text": "something viral pls, you decide the concept",
+  "labels": {
+   "deliverable": "unclear",
+   "goal": "unclear",
+   "message": "unclear",
+   "style": "unclear"
+  }
+ },
+ {
+  "id": 28,
+  "view": "creator",
+  "text": "Hi! Our app helps students split hostel expenses. Want short funny videos that make college kids download it. Script aap likho, we'll approve before you shoot. Can't pay much rn but will discuss.",
+  "labels": {
+   "deliverable": "confirmed",
+   "product": "confirmed",
+   "message": "confirmed",
+   "audience": "confirmed",
+   "goal": "confirmed",
+   "responsibilities": "confirmed",
+   "done": "confirmed",
+   "budget": "unclear"
+  }
+ },
+ {
+  "id": 29,
+  "view": "creator",
+  "text": "reel chahiye jaldi, last time jaisa hi. logo aur brand colours drive pe daal diye hai",
+  "labels": {
+   "deliverable": "confirmed",
+   "content": "confirmed",
+   "deadline": "unclear",
+   "style": "unclear"
+  }
+ },
+ {
+  "id": 30,
+  "view": "creator",
+  "text": "For our resort near Lonavala we need a 30 sec video highlighting the pool and monsoon views, to get weekend bookings from Mumbai families. We might also use the clips on our website, not decided. Advance 40%. 2 revisions max.",
+  "labels": {
+   "deliverable": "confirmed",
+   "product": "confirmed",
+   "message": "confirmed",
+   "goal": "confirmed",
+   "audience": "confirmed",
+   "payment": "confirmed",
+   "revisions": "confirmed",
+   "usage": "unclear"
+  }
+ }
+]
