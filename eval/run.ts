@@ -15,7 +15,7 @@ for (const c of cases) {
   for (const f of FIELDS[c.view]) {
     const mine = result.findings.filter((x) => x.field === f.id);
     const got = mine.some((x) => x.status === "confirmed") ? "confirmed" : mine.length ? "unclear" : "missing";
-    const want = c.labels[f.id] ?? "missing";
+    const want: string = c.labels[f.id] ?? "missing";
     if (want !== "confirmed") { gaps++; if (got !== "confirmed") found++; }
     if (got !== "confirmed") { flags++; if (want !== "confirmed") right++; }
     if (got === "confirmed") { confirmed++; if (want === "confirmed") confirmedRight++; }
