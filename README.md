@@ -2,7 +2,7 @@
 
 Paste a client's project request. Get what is **confirmed**, what is **unclear** and what is **missing**, an editable brief and checklist, and questions to send back.
 
-**Live link:** _add after deploying_
+**Live link:** https://briefready-app-nu.vercel.app
 
 ## Run it
 
@@ -49,7 +49,7 @@ Browser ◄── findings ── merge, review, edit, tick (lib/brief.ts) ─�
 | Improvement 1: project list | Built |
 | Improvement 2: WhatsApp and device link | Built |
 | Improvement 3: conflicting messages | Built for single-answer fields (pages, deadline, budget, revisions, payment) and refused features |
-| LLM with schema and quote checks | Code built; **not yet tested with a live model** |
+| LLM with schema and quote checks | Built. Live model (gemini-3.5-flash-lite) answers on the deployed site; accuracy not yet measured |
 | Test about 30 requests against plain ChatGPT | 30 requests run on the rule reader; model and ChatGPT comparison still to do |
 
 Changes from the plan: after two model failures the app uses the rule reader instead of showing an empty checklist. The model is asked for JSON with the schema in the prompt, then checked with Zod.
