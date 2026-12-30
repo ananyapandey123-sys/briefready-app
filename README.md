@@ -92,4 +92,4 @@ Read the first two with the third: "Missing" is the default, so gap recall is hi
 
 ## Team and contribution
 
-Ananya Pandey: _describe what you did yourself, for example research, interviews, product decisions, testing, deployment._
+Ananya Pandey: wrote the Round 1 plan, set up the GitHub repository, connected the Gemini API key, deployed the site on Vercel and checked that the live link works. Application code, tests and documentation were written by me and steps are performed by me during deployment.
